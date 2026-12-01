@@ -22,7 +22,7 @@ const RequestPlayground = () => {
       return {
         name: "Untitled Request",
         method: REST_METHOD.GET as REST_METHOD,
-        url: "https://krishna-mohan.vercel.app",
+        url: "https://editing-portfolio-ebon.vercel.app",
       };
     }
     return {
@@ -47,7 +47,7 @@ const RequestPlayground = () => {
       if (activeTab.collectionId) {
         try {
           await mutateAsync({
-            url: activeTab.url || "https://krishna-mohan.vercel.app",
+            url: activeTab.url || "https://editing-portfolio-ebon.vercel.app",
             method: activeTab.method as REST_METHOD,
             name: activeTab.title || "Untitled Request",
             body: activeTab.body,

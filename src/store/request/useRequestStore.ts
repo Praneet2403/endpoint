@@ -83,7 +83,7 @@ export const useRequestPlaygroundStore = create<playgroundState>((set) => ({
         id: nanoid(),
         title: "Untitled",
         method: "GET",
-        url: "https://krishna-mohan.vercel.app",
+        url: "https://editing-portfolio-ebon.vercel.app",
         body: "",
         headers: "",
         parameters: "",

@@ -26,7 +26,7 @@ const SaveRequestToCollectionModal = ({
   setIsModalOpen,
   requestData = {
     name: "Untitled",
-    url: "https://krishna-mohan.vercel.app",
+    url: "https://editing-portfolio-ebon.vercel.app",
     method: REST_METHOD.GET,
   },
   initialName = "Untitled",
